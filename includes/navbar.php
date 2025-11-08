@@ -15,7 +15,7 @@
                     <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
                         <i class="fas fa-table me-1"></i>Tables
                     </a>
-                    <ul class="dropdown-menu">
+                    <ul class="dropdown-menu dropdown-menu-dark">
                         <li><a class="dropdown-item" href="regions.php"><i class="fas fa-globe me-2"></i>Regions</a></li>
                         <li><a class="dropdown-item" href="countries.php"><i class="fas fa-flag me-2"></i>Countries</a></li>
                         <li><a class="dropdown-item" href="locations.php"><i class="fas fa-map-marker-alt me-2"></i>Locations</a></li>
@@ -29,4 +29,3 @@
         </div>
     </div>
 </nav>
-

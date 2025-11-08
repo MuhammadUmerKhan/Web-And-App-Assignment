@@ -2,7 +2,7 @@
 require_once 'config/database.php';
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,24 +10,44 @@ require_once 'config/database.php';
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <style>
+        body {
+            background-color: #0d1117;
+            color: #e6edf3;
+        }
         .hero-section {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #1f6feb 0%, #388bfd 100%);
             color: white;
             padding: 80px 0;
             margin-bottom: 40px;
         }
         .card {
+            background-color: #161b22;
+            border-color: #30363d;
             transition: transform 0.3s, box-shadow 0.3s;
             border: none;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
         }
         .card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.8);
         }
         .card-icon {
             font-size: 3rem;
-            color: #667eea;
+            color: #58a6ff;
+        }
+        .btn-primary {
+            background-color: #238636;
+            border-color: #238636;
+        }
+        .btn-primary:hover {
+            background-color: #2ea043;
+            border-color: #2ea043;
+        }
+        h1, h5 {
+            color: #e6edf3;
+        }
+        .card-text {
+            color: #8b949e;
         }
     </style>
 </head>
@@ -119,4 +139,3 @@ require_once 'config/database.php';
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
-

@@ -9,13 +9,78 @@ $columns = getTableColumns($pdo, $table_name);
 $countries = getTableData($pdo, 'countries');
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Locations - HR Management System</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0d1117;
+            color: #e6edf3;
+        }
+        .card {
+            background-color: #161b22;
+            border-color: #30363d;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .table {
+            color: #e6edf3;
+        }
+        .table-hover tbody tr:hover {
+            background-color: #21262d;
+        }
+        .input-group-text {
+            background-color: #21262d;
+            border-color: #30363d;
+            color: #e6edf3;
+        }
+        .form-control, .form-select {
+            background-color: #0d1117;
+            border-color: #30363d;
+            color: #e6edf3;
+        }
+        .form-control:focus, .form-select:focus {
+            background-color: #0d1117;
+            border-color: #58a6ff;
+            color: #e6edf3;
+            box-shadow: 0 0 0 0.25rem rgba(88, 166, 255, 0.25);
+        }
+        .btn-primary {
+            background-color: #238636;
+            border-color: #238636;
+        }
+        .btn-primary:hover {
+            background-color: #2ea043;
+            border-color: #2ea043;
+        }
+        .btn-outline-secondary {
+            color: #58a6ff;
+            border-color: #30363d;
+        }
+        .btn-outline-secondary:hover {
+            background-color: #21262d;
+            border-color: #58a6ff;
+        }
+        .modal-content {
+            background-color: #161b22;
+            border-color: #30363d;
+        }
+        .modal-header {
+            border-bottom-color: #30363d;
+        }
+        .modal-footer {
+            border-top-color: #30363d;
+        }
+        .form-label {
+            color: #e6edf3;
+        }
+        h2 {
+            color: #e6edf3;
+        }
+    </style>
 </head>
 <body>
     <?php include 'includes/navbar.php'; ?>
@@ -75,7 +140,7 @@ $countries = getTableData($pdo, 'countries');
             <div class="modal-content">
                 <div class="modal-header">
                     <h5 class="modal-title">Add New Location</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                 </div>
                 <form id="addForm">
                     <div class="modal-body">
@@ -211,4 +276,3 @@ $countries = getTableData($pdo, 'countries');
     </script>
 </body>
 </html>
-
